@@ -1,5 +1,5 @@
 {
-  "trainedAt": "2026-12-29T15:18:27.713140+00:00",
+  "trainedAt": "2026-12-29T15:49:12.594640+00:00",
   "classes": [
     "anger",
     "anxiety",
@@ -37,16 +37,16 @@
       "zcrNorm"
     ],
     "datasetSamples": 700,
-    "cvAccuracy": 0.8871,
-    "cvWeightedF1": 0.887,
+    "cvAccuracy": 0.8886,
+    "cvWeightedF1": 0.8884,
     "perClassF1": {
       "anger": 0.98,
       "anxiety": 0.9137,
-      "fatigue": 0.8657,
+      "fatigue": 0.8713,
       "joy": 0.806,
-      "neutral": 0.9754,
-      "sadness": 0.8586,
-      "stress": 0.81
+      "neutral": 0.9706,
+      "sadness": 0.8629,
+      "stress": 0.8141
     }
   },
   "distressModel": {

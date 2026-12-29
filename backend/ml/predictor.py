@@ -12,12 +12,11 @@ from typing import Any
 
 import joblib
 import numpy as np
-import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 from .build_datasets import DATA_DIR
-from .train_models import EMOTION_CLASSES, MODELS_DIR, VOICE_FEATURE_COLS, train_all_models
+from .train_models import EMOTION_CLASSES, MODELS_DIR, train_all_models
 
 GENERIC_VOICE_PLACEHOLDERS = {
     "i am checking in with a voice scan.",
@@ -148,23 +147,12 @@ class BaymaxAIEngine:
             else max(0.1, min(0.95, 0.20 + 0.40 * avg_vol + 0.15 * vol_var))
         )
 
-        row_df = pd.DataFrame(
-            [
-                {
-                    "averageVolume": avg_vol,
-                    "volumeVariance": vol_var,
-                    "speechRateWpm": wpm,
-                    "pauseCount": pauses,
-                    "pitchHz": pitch_hz,
-                    "pitchVariance": pitch_var,
-                    "spectralCentroidNorm": centroid,
-                    "zcrNorm": zcr,
-                }
-            ],
-            columns=VOICE_FEATURE_COLS,
+        row_arr = np.array(
+            [[avg_vol, vol_var, wpm, pauses, pitch_hz, pitch_var, centroid, zcr]],
+            dtype=np.float32,
         )
 
-        probs = self.voice_model.predict_proba(row_df)[0]
+        probs = self.voice_model.predict_proba(row_arr)[0]
         classes = list(self.voice_model.classes_)
         best_idx = int(np.argmax(probs))
         emotion_id = classes[best_idx]
