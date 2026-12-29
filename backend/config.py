@@ -30,7 +30,12 @@ def _safe_load_dotenv(env_path: Path) -> None:
 # Load root .env if present
 _safe_load_dotenv(BASE_DIR / ".env")
 
-DB_PATH = os.getenv("BAYMAX_DB_PATH", str(BACKEND_DIR / "baymax.db"))
+_DEFAULT_DB_PATH = (
+    "/tmp/baymax.db"
+    if os.getenv("VERCEL")
+    else str(BACKEND_DIR / "baymax.db")
+)
+DB_PATH = os.getenv("BAYMAX_DB_PATH", _DEFAULT_DB_PATH)
 HOST = os.getenv("BAYMAX_HOST", "0.0.0.0")
 PORT = int(os.getenv("BAYMAX_PORT", "8000"))
 

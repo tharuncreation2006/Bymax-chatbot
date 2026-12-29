@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 import json
 import math
+import os
 from pathlib import Path
 import random
 from typing import Any
@@ -40,29 +41,47 @@ class BaymaxAIEngine:
         if self._loaded and not force_reload:
             return
 
+        runtime_models_dir = Path("/tmp/baymax_models") if os.getenv("VERCEL") else MODELS_DIR
         text_path = MODELS_DIR / "text_emotion_model.joblib"
         voice_path = MODELS_DIR / "voice_emotion_model.joblib"
         distress_path = MODELS_DIR / "distress_regressor.joblib"
         metrics_path = MODELS_DIR / "model_metrics.json"
         kb_path = DATA_DIR / "suggestion_knowledge_base.json"
 
-        if not (text_path.is_file() and voice_path.is_file() and distress_path.is_file()):
-            train_all_models()
+        loaded_from_disk = False
+        if not force_reload and text_path.is_file() and voice_path.is_file() and distress_path.is_file():
+            try:
+                self.text_model = joblib.load(text_path)
+                self.voice_model = joblib.load(voice_path)
+                self.distress_model = joblib.load(distress_path)
+                loaded_from_disk = True
+            except Exception:
+                # Fallback if pickle/numpy versions differ across OS/Python builds (e.g. Vercel Linux)
+                loaded_from_disk = False
 
-        self.text_model = joblib.load(text_path)
-        self.voice_model = joblib.load(voice_path)
-        self.distress_model = joblib.load(distress_path)
+        if not loaded_from_disk:
+            train_all_models(models_dir=runtime_models_dir, run_cv=False)
+            self.text_model = joblib.load(runtime_models_dir / "text_emotion_model.joblib")
+            self.voice_model = joblib.load(runtime_models_dir / "voice_emotion_model.joblib")
+            self.distress_model = joblib.load(runtime_models_dir / "distress_regressor.joblib")
 
         if metrics_path.is_file():
             self.metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
+        elif (runtime_models_dir / "model_metrics.json").is_file():
+            self.metrics = json.loads((runtime_models_dir / "model_metrics.json").read_text(encoding="utf-8"))
         if kb_path.is_file():
             self.knowledge_base = json.loads(kb_path.read_text(encoding="utf-8"))
 
         self._loaded = True
 
     def reload_after_retrain(self) -> dict[str, Any]:
-        metrics = train_all_models()
-        self.ensure_loaded(force_reload=True)
+        target_dir = Path("/tmp/baymax_models") if os.getenv("VERCEL") else MODELS_DIR
+        metrics = train_all_models(models_dir=target_dir, run_cv=not bool(os.getenv("VERCEL")))
+        self.text_model = joblib.load(target_dir / "text_emotion_model.joblib")
+        self.voice_model = joblib.load(target_dir / "voice_emotion_model.joblib")
+        self.distress_model = joblib.load(target_dir / "distress_regressor.joblib")
+        self.metrics = metrics
+        self._loaded = True
         return metrics
 
     @staticmethod
