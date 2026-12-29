@@ -1,0 +1,150 @@
+{
+  "joy": {
+    "summary": "Positive emotional energy and optimism indicators are elevated. Reinforcing gratitude helps sustain resilience.",
+    "baymaxNote": "My multimodal scan registers bright emotional energy. Let us preserve this momentum!",
+    "physical": [
+      { "tip": "Take a 15-minute sunshine walk outdoors to sustain natural endorphins.", "tags": "walk outdoor sun energy happy celebrate" },
+      { "tip": "Do a quick celebratory stretch and shoulder roll to keep physical vitality flowing.", "tags": "stretch posture energy excited proud" },
+      { "tip": "Hydrate with a refreshing glass of water or lemon-infused water.", "tags": "water hydrate morning refreshed coffee" },
+      { "tip": "Play an upbeat song you love and move freely for 3 minutes.", "tags": "music dance upbeat cheerful happy" },
+      { "tip": "Share your good news with a friend or family member today.", "tags": "friends family share proud news" }
+    ],
+    "mental": [
+      { "tip": "Write down 3 specific things you feel grateful for right now.", "tags": "grateful thankful journal happy blessed" },
+      { "tip": "Spend 15 minutes on a favorite creative hobby, music, or sketching.", "tags": "creative art music hobby inspired" },
+      { "tip": "Pause for 60 seconds of mindful appreciation to lock in this positive memory.", "tags": "mindful calm peaceful savor joy" },
+      { "tip": "Send an encouraging note to someone you care about.", "tags": "kind friend message appreciate" }
+    ],
+    "affirmations": [
+      "I welcome happiness and allow myself to fully enjoy every positive moment.",
+      "My positive energy creates warmth for both myself and others.",
+      "I deserve to celebrate my progress and accomplishments."
+    ]
+  },
+  "sadness": {
+    "summary": "Gentle sadness or emotional heaviness detected. Compassionate pacing and warm comfort are prioritized.",
+    "baymaxNote": "It is okay to feel down or cry. I am right beside you with warm, gentle support.",
+    "physical": [
+      { "tip": "Drink a warm cup of chamomile tea or warm water to soothe your throat and chest.", "tags": "tea warm comfort crying throat chest" },
+      { "tip": "Wrap yourself in a soft blanket or hold a warm mug for grounding comfort.", "tags": "blanket cozy lonely hurt comfort hug" },
+      { "tip": "Step near natural sunlight or open a window for 5 minutes of fresh air.", "tags": "sunlight air morning gray gloom" },
+      { "tip": "Gently roll your shoulders back and unclench your chest and jaw.", "tags": "chest heavy tight tension sorrow" },
+      { "tip": "Lie down with your legs resting up against a wall for 5 minutes to calm your nervous system.", "tags": "rest tired exhausted heavy low" }
+    ],
+    "mental": [
+      { "tip": "Try the 5-4-3-2-1 sensory grounding check: name 5 things you see and 4 you can touch.", "tags": "grounding lonely empty overwhelmed grief" },
+      { "tip": "Write down what is hurting in a private journal without judging your feelings.", "tags": "journal write grief miss heartbreak pain" },
+      { "tip": "Listen to soft, comforting acoustic music or gentle rain sounds.", "tags": "music rain lonely quiet night" },
+      { "tip": "Reach out to one trusted friend, family member, or counselor for a brief chat.", "tags": "alone lonely talk friend support" }
+    ],
+    "affirmations": [
+      "This heavy feeling is temporary. I am gentle with myself while I heal.",
+      "My feelings are valid, and I do not have to carry everything alone.",
+      "I allow myself time to rest and recover at my own pace."
+    ]
+  },
+  "anxiety": {
+    "summary": "Elevated cognitive worry or rapid vocal pacing detected. Vagus-nerve calming and present-moment grounding are recommended.",
+    "baymaxNote": "Racing thoughts can make everything feel urgent. Let us slow your breathing together.",
+    "physical": [
+      { "tip": "Practice 4-7-8 breathing: inhale 4s, hold 7s, and exhale slowly for 8s.", "tags": "breath breathing panic heart racing shallow chest" },
+      { "tip": "Splash cool water on your face or hold a cool glass to stimulate the calming vagus nerve.", "tags": "panic scared shaky hot nervous heart" },
+      { "tip": "Drop your shoulders away from your ears, unclench your jaw, and open your palms.", "tags": "tense jaw shoulders shaky hands" },
+      { "tip": "Press both feet flat against the floor and notice the solid support beneath you.", "tags": "ground floor dizzy uneasy restless" },
+      { "tip": "Take 3 long physiological sighs (double inhale through nose, long slow exhale through mouth).", "tags": "breath tight chest dread anxious" }
+    ],
+    "mental": [
+      { "tip": "Write down your top worry, then write one small action you can control in the next 10 minutes.", "tags": "overthinking worried exam meeting interview future" },
+      { "tip": "Challenge worst-case loops: ask 'What is the most realistic next step right now?'", "tags": "worst case fear fail scared decision" },
+      { "tip": "Limit checking notifications or news for the next 30 minutes to quiet mental noise.", "tags": "phone waiting news checking restless" },
+      { "tip": "Use the Baymax Guided Breathing Tool to pace your heart rate back to baseline.", "tags": "breathing panic spike heart calm" }
+    ],
+    "affirmations": [
+      "I am safe in this moment. I breathe in calm and exhale tension.",
+      "Thoughts are signals, not certainties; I can take this one minute at a time.",
+      "I have navigated difficult moments before, and I can navigate this one too."
+    ]
+  },
+  "anger": {
+    "summary": "High emotional arousal and tension detected. Safe physical discharge and a cooling pause will restore clarity.",
+    "baymaxNote": "Frustration means a boundary felt crossed. Let us safely release the pressure before responding.",
+    "physical": [
+      { "tip": "Step into a quiet space for 5 minutes and wash your hands or face with cold water.", "tags": "cool water furious mad room quiet" },
+      { "tip": "Release adrenaline with a brisk 5-minute walk or 15 jumping jacks.", "tags": "energy adrenaline walk tense mad" },
+      { "tip": "Unclench your fists and jaw, then drop your shoulders while exhaling loudly 3 times.", "tags": "jaw clenched fists tight yell" },
+      { "tip": "Squeeze a stress ball or pillow firmly for 5 seconds, then fully release for 10 seconds.", "tags": "punch pillow frustrated tense muscles" }
+    ],
+    "mental": [
+      { "tip": "Pause 60 seconds and count backward slowly from 20 before sending any reply.", "tags": "email message argument reply meeting" },
+      { "tip": "Write an uncensored draft note to vent what angered you, then delete or shred it without sending.", "tags": "unfair blame disrespect betrayed angry" },
+      { "tip": "Identify one boundary or constructive outcome you actually want from this situation.", "tags": "boundary unfair solution respect" },
+      { "tip": "Lower sensory load by turning down harsh lights or loud background noise.", "tags": "noise commotion irritated overwhelmed" }
+    ],
+    "affirmations": [
+      "I acknowledge my anger and choose to protect my peace with calm clarity.",
+      "Pausing gives me strength and control over how I respond.",
+      "I release tension from my body and return to steady balance."
+    ]
+  },
+  "stress": {
+    "summary": "High cognitive workload and pressure indicators detected. Task triage and micro-breaks will protect you from burnout.",
+    "baymaxNote": "Carrying too many demands at once drains your system. Let us simplify your next 25 minutes.",
+    "physical": [
+      { "tip": "Step away from all screens for 10 minutes and drink 250ml of cold water.", "tags": "screen headache head pain desk emails" },
+      { "tip": "Perform gentle neck rolls, shoulder shrugs, and an overhead ribcage stretch.", "tags": "neck shoulders tight head pain posture" },
+      { "tip": "Gently massage your temples and brow for 60 seconds with slow breaths.", "tags": "headache pounding temple pressure" },
+      { "tip": "Stand up and stretch your back and calves away from your workspace.", "tags": "desk sitting shifts overworked" }
+    ],
+    "mental": [
+      { "tip": "Pick only your top 2 must-do tasks for today and defer everything else to tomorrow.", "tags": "deadlines tasks to-do list overwhelmed priorities" },
+      { "tip": "Use one 25-minute focus block followed by a strict 5-minute rest break (Pomodoro).", "tags": "exam study report project focus" },
+      { "tip": "Silence non-essential phone and chat notifications for the next 45 minutes.", "tags": "interruptions emails notifications chaotic" },
+      { "tip": "Break the largest task into one tiny 5-minute starting step.", "tags": "start behind swamped assignment" }
+    ],
+    "affirmations": [
+      "I do not have to finish everything today; steady progress is enough.",
+      "I am allowed to set boundaries and take restorative breaks.",
+      "One focused step at a time moves me forward without burnout."
+    ]
+  },
+  "fatigue": {
+    "summary": "Low energy reserves and physical tiredness detected. Hydration, eye rest, and restorative downtime are essential.",
+    "baymaxNote": "Rest is a biological necessity, not a luxury. Let us recharge your battery gently.",
+    "physical": [
+      { "tip": "Drink 250–350ml of water (or electrolyte water) right now to combat dehydration fatigue.", "tags": "headache dehydrated coffee tired drained" },
+      { "tip": "Rest your eyes in a dimly lit room for 10–15 minutes away from blue-light screens.", "tags": "eyes screen headache dim sleep" },
+      { "tip": "If schedule permits, take a 15–20 minute power nap or lie down quietly with eyes closed.", "tags": "nap sleepy exhausted worn out bed" },
+      { "tip": "Do light calf and hamstring stretches to gently refresh circulation without straining.", "tags": "heavy legs sore stiff standing" }
+    ],
+    "mental": [
+      { "tip": "Lower screen brightness and switch to warm/night mode immediately.", "tags": "screen late night eyes headache" },
+      { "tip": "Postpone complex decisions until after you have rested and hydrated.", "tags": "foggy unfocused tired work" },
+      { "tip": "Try a 4-7-8 wind-down breathing cycle in a dark, quiet room if struggling to sleep.", "tags": "insomnia can't sleep night sleepless" },
+      { "tip": "Give yourself full permission to pause without guilt tonight.", "tags": "guilt burnout empty drained" }
+    ],
+    "affirmations": [
+      "Rest restores my strength and protects my long-term health.",
+      "I honor my body's signals for sleep, water, and recovery.",
+      "Slowing down now helps me feel clearer and stronger tomorrow."
+    ]
+  },
+  "neutral": {
+    "summary": "Your emotional and acoustic indicators are calm, steady, and balanced.",
+    "baymaxNote": "A centered baseline is ideal for sustaining physical and mental wellness.",
+    "physical": [
+      { "tip": "Maintain relaxed upright posture and take a slow stretch break every hour.", "tags": "posture desk routine stretch calm" },
+      { "tip": "Drink a glass of water and enjoy a balanced, nourishing snack.", "tags": "water lunch routine healthy" },
+      { "tip": "Take a short 5-minute walk or step outdoors for fresh daylight.", "tags": "walk afternoon routine peaceful" }
+    ],
+    "mental": [
+      { "tip": "Choose one meaningful, calm intention for the next few hours.", "tags": "goal routine focus reading" },
+      { "tip": "Enjoy 3 minutes of mindful breathing to reinforce your steady baseline.", "tags": "breathing mindfulness calm steady" },
+      { "tip": "Connect briefly with someone you appreciate or enjoy a quiet hobby.", "tags": "music hobby home relaxing" }
+    ],
+    "affirmations": [
+      "I am centered, steady, and ready for a peaceful day.",
+      "I appreciate the quiet clarity of a calm mind.",
+      "I move through my day with balance and confidence."
+    ]
+  }
+}

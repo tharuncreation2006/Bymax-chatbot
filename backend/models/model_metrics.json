@@ -1,0 +1,55 @@
+{
+  "trainedAt": "2026-12-29T15:18:27.713140+00:00",
+  "classes": [
+    "anger",
+    "anxiety",
+    "fatigue",
+    "joy",
+    "neutral",
+    "sadness",
+    "stress"
+  ],
+  "textModel": {
+    "algorithm": "TF-IDF (Word 1-3 + Char 3-5) Soft-Voting Ensemble (LogReg + ComplementNB + Calibrated LinearSVC)",
+    "datasetSamples": 714,
+    "cvAccuracy": 0.9104,
+    "cvWeightedF1": 0.9104,
+    "perClassF1": {
+      "anger": 0.9275,
+      "anxiety": 0.9192,
+      "fatigue": 0.9417,
+      "joy": 0.9026,
+      "neutral": 0.9118,
+      "sadness": 0.8667,
+      "stress": 0.9038
+    }
+  },
+  "voiceModel": {
+    "algorithm": "StandardScaler + Soft-Voting Ensemble (RandomForest + ExtraTrees + GradientBoosting + LogReg)",
+    "features": [
+      "averageVolume",
+      "volumeVariance",
+      "speechRateWpm",
+      "pauseCount",
+      "pitchHz",
+      "pitchVariance",
+      "spectralCentroidNorm",
+      "zcrNorm"
+    ],
+    "datasetSamples": 700,
+    "cvAccuracy": 0.8871,
+    "cvWeightedF1": 0.887,
+    "perClassF1": {
+      "anger": 0.98,
+      "anxiety": 0.9137,
+      "fatigue": 0.8657,
+      "joy": 0.806,
+      "neutral": 0.9754,
+      "sadness": 0.8586,
+      "stress": 0.81
+    }
+  },
+  "distressModel": {
+    "algorithm": "RandomForestRegressor (Emotion Probability + Prosodic Intensity -> Distress 1-10)"
+  }
+}
